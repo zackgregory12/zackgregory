@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Migration Assessment — Contoso Distribution</title>
+<style>
+  :root { --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --accent:#1d4ed8; --bg:#ffffff;
+          --hi:#b91c1c; --md:#b45309; --lo:#15803d; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  .page { max-width:960px; margin:0 auto; padding:32px 24px; }
+  header { display:flex; justify-content:space-between; align-items:flex-end;
+           border-bottom:3px solid var(--accent); padding-bottom:12px; margin-bottom:24px; }
+  .brand { font-weight:700; letter-spacing:.08em; color:var(--accent); font-size:12px; }
+  h1 { margin:4px 0 0; font-size:24px; }
+  h2 { font-size:15px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted);
+       margin:28px 0 10px; }
+  .meta { text-align:right; color:var(--muted); font-size:12px; }
+  .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+  .kpi { border:1px solid var(--line); border-radius:8px; padding:14px; }
+  .kpi .v { font-size:26px; font-weight:700; }
+  .kpi .l { color:var(--muted); font-size:12px; }
+  .summary { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px;
+             border-radius:4px; }
+  table { width:100%; border-collapse:collapse; }
+  th, td { text-align:left; padding:8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-size:12px; color:var(--muted); font-weight:600; }
+  td.n { text-align:right; width:60px; }
+  code { font-size:12px; background:#f1f5f9; padding:1px 5px; border-radius:4px; }
+  .muted { color:var(--muted); font-size:12px; }
+  .tier { font-size:11px; font-weight:700; padding:2px 8px; border-radius:10px; color:#fff; }
+  .tier.high { background:var(--hi); } .tier.medium { background:var(--md); }
+  .tier.low { background:var(--lo); }
+  .tag { font-size:11px; color:var(--hi); border:1px solid var(--hi); border-radius:10px;
+         padding:0 6px; margin-left:4px; white-space:nowrap; }
+  .phases { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+  .phase { border:1px solid var(--line); border-radius:8px; padding:14px; }
+  .phase b { display:block; margin-bottom:4px; }
+  footer { margin-top:32px; padding-top:12px; border-top:1px solid var(--line);
+           color:var(--muted); font-size:11px; }
+  @media (max-width:640px) { .kpis, .phases { grid-template-columns:1fr 1fr; }
+                              header { flex-direction:column; align-items:flex-start; }
+                              .meta { text-align:left; margin-top:8px; } }
+  @media print { .page { padding:0; } h2 { break-after:avoid; } tr { break-inside:avoid; } }
+</style></head>
+<body><div class="page">
+<header>
+  <div><div class="brand">SIGNAL NORTH</div>
+       <h1>SQL Server → Lakehouse Migration Assessment</h1>
+       <div class="muted">Contoso Distribution · source: <code>messy_legacy.sql</code></div></div>
+  <div class="meta">October 28, 2026<br>2 functions · 3 procedures · 4 tables · 1 trigger · 1 view</div>
+</header>
+
+<div class="kpis">
+  <div class="kpi"><div class="v">11</div><div class="l">Objects inventoried</div></div>
+  <div class="kpi"><div class="v">54<span class="muted">/100</span></div>
+       <div class="l">Complexity index</div></div>
+  <div class="kpi"><div class="v">58.0</div><div class="l">Est. effort (hours)</div></div>
+  <div class="kpi"><div class="v">2</div><div class="l">High-complexity objects</div></div>
+</div>
+
+<h2>Executive summary</h2>
+<div class="summary">Contoso Distribution&#x27;s SQL Server database migration assessment reveals 4 tables, 1 view, 3 procedures, 2 functions, and 1 trigger, with an overall complexity index of 54 out of 100. The migration effort is estimated to require 58.0 hours to complete, driven by high-complexity objects such as dbo.usp_syncfromlegacyerp and dbo.usp_rebuildcustomertotals. The assessment identified several risk flags, including 1 linked_server, 1 xp_cmdshell, 1 clr, and 1 xml_processing, alongside type risks like 1 geography and 1 hierarchyid. To ensure a successful lakehouse migration, expert review is required for dbo.usp_syncfromlegacyerp, dbo.fn_regexmatch, dbo.trg_salesorder_audit, dbo.usp_dynamicreport, and dbo.fn_parseattributes.
+<ol style='margin:10px 0 0'><li>Allocate the 58.0 estimated hours to address the migration of the database objects.</li><li>Conduct an expert review on the objects needing review: dbo.usp_syncfromlegacyerp, dbo.fn_regexmatch, dbo.trg_salesorder_audit, dbo.usp_dynamicreport, and dbo.fn_parseattributes.</li><li>Address high-risk elements including 1 linked_server, 1 xp_cmdshell, 1 clr, and 1 geography type risk during the lakehouse transition.</li></ol></div>
+
+<h2>Recommended migration phases</h2>
+<div class="phases">
+  <div class="phase"><b>1 · Foundation</b>4 tables + 1 low-complexity objects
+       <div class="muted">≈ 4.0 hrs · land Bronze/Silver Delta tables</div></div>
+  <div class="phase"><b>2 · Core logic</b>4 medium-complexity objects
+       <div class="muted">≈ 22 hrs · convert to Spark SQL / PySpark</div></div>
+  <div class="phase"><b>3 · Hard cases</b>2 high-complexity objects
+       <div class="muted">≈ 32 hrs · 5 flagged for expert review</div></div>
+</div>
+
+<h2>Migration risk constructs</h2>
+<table><tr><th>Construct</th><th class="n">Objects</th><th>Migration note</th></tr><tr><td><code>raiserror_throw</code></td><td class='n'>2</td><td>Error raising; map to Python exceptions.</td></tr><tr><td><code>hints</code></td><td class='n'>1</td><td>Locking hints; drop (not applicable in lakehouse).</td></tr><tr><td><code>cursor</code></td><td class='n'>1</td><td>Row-by-row cursor; rewrite as set-based PySpark/SQL.</td></tr><tr><td><code>temp_tables</code></td><td class='n'>1</td><td>Temp tables; replace with temp views or DataFrames.</td></tr><tr><td><code>while_loop</code></td><td class='n'>1</td><td>Procedural loop; rewrite as set-based logic.</td></tr><tr><td><code>dynamic_sql</code></td><td class='n'>1</td><td>Dynamic SQL; needs manual review and parameterized rewrite.</td></tr><tr><td><code>linked_server</code></td><td class='n'>1</td><td>Cross-server access; replace with lakehouse ingestion or shortcuts.</td></tr><tr><td><code>xp_cmdshell</code></td><td class='n'>1</td><td>OS shell access; must be re-platformed (no lakehouse equivalent).</td></tr><tr><td><code>merge</code></td><td class='n'>1</td><td>MERGE semantics; map to Delta MERGE INTO (usually straightforward).</td></tr><tr><td><code>explicit_transactions</code></td><td class='n'>1</td><td>Explicit transactions; Delta is ACID per table, multi-table needs design.</td></tr><tr><td><code>try_catch</code></td><td class='n'>1</td><td>TRY/CATCH; map to Python try/except in notebooks.</td></tr><tr><td><code>xml_processing</code></td><td class='n'>1</td><td>XML processing; parse with Spark XML or from_xml functions.</td></tr><tr><td><code>clr</code></td><td class='n'>1</td><td>SQLCLR .NET code; rewrite as Python/Scala UDF or notebook logic.</td></tr><tr><td><code>goto</code></td><td class='n'>1</td><td>GOTO control flow; restructure logic.</td></tr></table>
+
+<h2>Data type risks</h2>
+<table><tr><th>Type</th><th class="n">Tables</th><th>Migration note</th></tr><tr><td><code>ntext</code></td><td class='n'>1</td><td>Deprecated LOB; map to string.</td></tr><tr><td><code>xml</code></td><td class='n'>1</td><td>Store as string; parse downstream.</td></tr><tr><td><code>timestamp</code></td><td class='n'>1</td><td>Rowversion, not a datetime; map to binary or drop.</td></tr><tr><td><code>geography</code></td><td class='n'>1</td><td>Spatial type; store as WKT/WKB string or use a geo library.</td></tr><tr><td><code>hierarchyid</code></td><td class='n'>1</td><td>No Spark equivalent; store as string path.</td></tr><tr><td><code>sql_variant</code></td><td class='n'>1</td><td>Variant type; split into typed columns or store as string.</td></tr><tr><td><code>computed_columns</code></td><td class='n'>1</td><td>Review computed column logic.</td></tr></table>
+
+<h2>Code objects by complexity</h2>
+<table><tr><th>Tier</th><th>Object</th><th>Recommended approach</th></tr><tr><td><span class='tier high'>High</span></td><td><code>dbo.usp_syncfromlegacyerp</code><div class='muted'>Procedure · score 31</div></td><td><b>PySpark notebook</b> — Migrate the procedure to a PySpark notebook that replaces the Linked Server and OPENQUERY connections with Spark JDBC readers. Implement the Customer table merge using Delta Lake&#x27;s MERGE INTO SQL syntax, and replace the local BCP file export with a Spark write operation to ADLS or DBFS. Replace the explicit SQL transactions and TRY/CATCH block with Python try-except blocks to handle errors and log failures. <span class='tag'>Expert review</span></td></tr><tr><td><span class='tier high'>High</span></td><td><code>dbo.usp_rebuildcustomertotals</code><div class='muted'>Procedure · score 17</div></td><td><b>Spark SQL view</b> — Replace the cursor, loop, and temporary table with a declarative Spark SQL view. The view will perform a LEFT JOIN from the Customer table to the SalesOrder table, grouping by CustomerID and calculating the SUM of LineTotal to achieve the exact same result set in a single, highly optimized distributed query.</td></tr><tr><td><span class='tier medium'>Medium</span></td><td><code>dbo.fn_regexmatch</code><div class='muted'>Function · score 13</div></td><td><b>Python UDF</b> — Migrate this CLR function by implementing a Python UDF using Python&#x27;s native &#x27;re&#x27; library and registering it as a Spark SQL function. Alternatively, replace calls to this function in downstream SQL queries with Spark&#x27;s native &#x27;regexp_like&#x27; or &#x27;rlike&#x27; functions for better performance. Ensure the regex pattern syntax is compatible between .NET and Python/Java flavors. <span class='tag'>Expert review</span></td></tr><tr><td><span class='tier medium'>Medium</span></td><td><code>dbo.trg_salesorder_audit</code><div class='muted'>Trigger · score 12</div></td><td><b>PySpark notebook</b> — Migrate the trigger logic into a PySpark notebook that handles all writes to the SalesOrder Delta table. The notebook will count the incoming DataFrame records, raise a Python exception to abort the transaction if the count exceeds 1000, and otherwise perform the write operation while appending a corresponding action record (&#x27;INSERT&#x27;, &#x27;UPDATE&#x27;, or &#x27;DELETE&#x27;) to the AuditLog Delta table. <span class='tag'>Expert review</span></td></tr><tr><td><span class='tier medium'>Medium</span></td><td><code>dbo.usp_dynamicreport</code><div class='muted'>Procedure · score 11</div></td><td><b>PySpark notebook</b> — Recreate this procedure as a PySpark notebook that accepts table_name and where_clause as parameters. Use spark.read.table to dynamically load the target Delta table, apply the filter using the Spark SQL expression, and then execute a Delta update on the AuditLog table to record the read action. <span class='tag'>Expert review</span></td></tr><tr><td><span class='tier medium'>Medium</span></td><td><code>dbo.fn_parseattributes</code><div class='muted'>Function · score 7</div></td><td><b>Python UDF</b> — Recreate this table-valued function as a PySpark User-Defined Table Function (UDTF) or a Python UDF returning an array of structs. Use Python&#x27;s standard &#x27;xml.etree.ElementTree&#x27; library to parse the XML string, extract the &#x27;name&#x27; attribute and text value of each &#x27;/attrs/attr&#x27; element, and return them as structured rows. <span class='tag'>Expert review</span></td></tr><tr><td><span class='tier low'>Low</span></td><td><code>dbo.vopenorders</code><div class='muted'>View · score 3</div></td><td><span class='muted'>Low complexity; standard conversion.</span></td></tr></table>
+
+<footer>
+  Inventory, scores, and effort figures are computed deterministically from the schema script.
+  Recommended approaches are AI-assisted (gemini-3.5-flash)
+  and reviewed by Signal North before delivery. Effort figures are planning estimates, not quotes.
+</footer>
+</div></body></html>

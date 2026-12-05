@@ -1,0 +1,132 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [5 0 R 7 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3983 >>
+stream
+BT /B 28 Tf 0.075 0.16 0.19 rg 45 740 Td (ZACK GREGORY) Tj ET
+BT /R 13.4 Tf 0.05 0.33 0.31 rg 45 717 Td (Enterprise data architecture and analytics leadership) Tj ET
+BT /R 10.1 Tf 0.075 0.16 0.19 rg 45 697 Td (Frisco, TX  |  Open to remote  |  jonzgregory@gmail.com  |  linkedin.com/in/zackgregory) Tj ET
+0.68 0.74 0.72 RG 0.5 w 45 681 m 567 681 l S
+0.68 0.74 0.72 RG 0.5 w 45 42 m 567 42 l S
+BT /R 9 Tf 0.25 0.32 0.33 rg 45 26 Td (Zack Gregory   /   Data Architecture & Analytics) Tj ET
+BT /R 9 Tf 0.25 0.32 0.33 rg 543 26 Td (1 / 2) Tj ET
+BT /B 9.3 Tf 0.05 0.33 0.31 rg 45 655 Td (PROFESSIONAL PROFILE) Tj ET
+0.68 0.74 0.72 RG 0.5 w 45 648 m 567 648 l S
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 632 Td (Data architect and principal consultant with 16 years in enterprise data platforms,) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 616 Td (including six years of hands-on Databricks experience. Owns current-state assessments,) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 600 Td (target-state architecture, migration roadmaps and engineering standards. Led a 21-person) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 584 Td (data pipeline engineering team and delivered $12M+ in measurable value across Affirma) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 568 Td (client programs.) Tj ET
+BT /B 9.3 Tf 0.05 0.33 0.31 rg 45 546 Td (ARCHITECTURE AND ENGINEERING) Tj ET
+0.68 0.74 0.72 RG 0.5 w 45 539 m 567 539 l S
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 523 Td (Azure Databricks, PySpark, Spark SQL, Delta Lake, Auto Loader, Delta Live Tables, Unity) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 507 Td (Catalog, Azure Data Factory, Microsoft Fabric, Azure DevOps CI/CD and Terraform.) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 485 Td (Medallion architecture, dimensional modeling, historical dimensions, source-to-target) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 469 Td (mapping, metadata, lineage, data quality and governance. SQL Server, Power BI, Tableau and) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 453 Td (Python.) Tj ET
+BT /B 9.3 Tf 0.05 0.33 0.31 rg 45 431 Td (PROFESSIONAL EXPERIENCE) Tj ET
+0.68 0.74 0.72 RG 0.5 w 45 424 m 567 424 l S
+BT /B 14 Tf 0.075 0.16 0.19 rg 45 408 Td (Vantage Specialty Chemicals) Tj ET
+BT /R 9.5 Tf 0.25 0.32 0.33 rg 435 408 Td (Oct 2025 – Aug 2026) Tj ET
+BT /B 10.2 Tf 0.05 0.33 0.31 rg 45 393 Td (Head of Data Analytics & Reporting) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 375 Td (Owned enterprise data architecture, platform direction and governance for a global) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 359 Td (manufacturer. Led a three-person data engineering and BI team.) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 337 Td (Assessed inherited databases, ETL and integration workflows. Documented transformations,) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 321 Td (definitions and lineage, and sequenced a phased Databricks and Fabric modernization) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 305 Td (roadmap.) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 283 Td (Designed and delivered a Bronze/Silver/Gold lakehouse integrating 10+ ERP systems across) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 267 Td (approximately 20 company codes and multiple currencies. Retained source history in Bronze) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 251 Td (and designed 18 conformed Silver tables with Type 2 history and cross-source master-data) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 235 Td (bridges.) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 213 Td (Wrote and reviewed PySpark and Spark SQL pipelines for incremental ingestion and) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 197 Td (declarative transformations. Established Unity Catalog access groups and engineering) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 181 Td (standards.) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 159 Td (Partnered with Finance, Supply Chain and Commercial on data ownership and Gold models.) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 143 Td (Governed data products reduced manual reconciliation and saved approximately $40K annually.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4286 >>
+stream
+BT /B 28 Tf 0.075 0.16 0.19 rg 45 740 Td (ZACK GREGORY) Tj ET
+BT /R 13.4 Tf 0.05 0.33 0.31 rg 45 717 Td (Enterprise data architecture and analytics leadership) Tj ET
+BT /R 10.1 Tf 0.075 0.16 0.19 rg 45 697 Td (Frisco, TX  |  Open to remote  |  jonzgregory@gmail.com  |  linkedin.com/in/zackgregory) Tj ET
+0.68 0.74 0.72 RG 0.5 w 45 681 m 567 681 l S
+0.68 0.74 0.72 RG 0.5 w 45 42 m 567 42 l S
+BT /R 9 Tf 0.25 0.32 0.33 rg 45 26 Td (Zack Gregory   /   Data Architecture & Analytics) Tj ET
+BT /R 9 Tf 0.25 0.32 0.33 rg 543 26 Td (2 / 2) Tj ET
+BT /B 14 Tf 0.075 0.16 0.19 rg 45 655 Td (Affirma Consulting) Tj ET
+BT /R 9.5 Tf 0.25 0.32 0.33 rg 435 655 Td (2022 – 2025) Tj ET
+BT /B 10.2 Tf 0.05 0.33 0.31 rg 45 640 Td (Principal Consultant, Data, Analytics, Engineering & AI) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 622 Td (Owned technical pre-sales and statement of work development for Amazon, Microsoft and Meta) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 606 Td (engagements. Defined requirements, solution scope, deliverables and delivery plans.) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 584 Td (Meta: managed the 21-person data pipeline engineering team supporting Ray-Ban Meta and) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 568 Td (Oakley Meta smart-glasses programs. Built a centralized partner platform with Databricks) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 552 Td (and Python.) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 530 Td (Microsoft: led Azure BI platform design and rollout for internal sales and marketing.) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 514 Td (Amazon: directed data infrastructure and reporting delivery for supply chain and vendor) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 498 Td (management.) Tj ET
+BT /B 14 Tf 0.075 0.16 0.19 rg 45 476 Td (ClubCorp) Tj ET
+BT /R 9.5 Tf 0.25 0.32 0.33 rg 435 476 Td (2021 – 2022) Tj ET
+BT /B 10.2 Tf 0.05 0.33 0.31 rg 45 461 Td (Director, Data Analytics & BI) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 443 Td (Led a Tableau-to-Power BI migration across 140+ country clubs and rebuilt semantic and) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 427 Td (reporting layers for operations and marketing. Consolidated club-level extracts in Azure) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 411 Td (pipelines.) Tj ET
+BT /B 14 Tf 0.075 0.16 0.19 rg 45 389 Td (ARCHER Systems) Tj ET
+BT /R 9.5 Tf 0.25 0.32 0.33 rg 435 389 Td (2020 – 2021) Tj ET
+BT /B 10.2 Tf 0.05 0.33 0.31 rg 45 374 Td (Senior Manager & Project Manager, Data Management & BI) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 356 Td (Directed analytics for legal claims and treasury data. Established modeling and management) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 340 Td (standards for compliance and internal reporting.) Tj ET
+BT /B 14 Tf 0.075 0.16 0.19 rg 45 318 Td (TMX Finance) Tj ET
+BT /R 9.5 Tf 0.25 0.32 0.33 rg 435 318 Td (2019 – 2020) Tj ET
+BT /B 10.2 Tf 0.05 0.33 0.31 rg 45 303 Td (Data Analytics Manager) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 285 Td (Architected a centralized data platform integrating marketing and finance across Azure,) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 269 Td (Salesforce and Power BI.) Tj ET
+BT /B 14 Tf 0.075 0.16 0.19 rg 45 247 Td (Lonestar Solutions, LLC) Tj ET
+BT /R 9.5 Tf 0.25 0.32 0.33 rg 435 247 Td (2016 – 2019) Tj ET
+BT /B 10.2 Tf 0.05 0.33 0.31 rg 45 232 Td (Freelance Consultant, Data & BI Strategy) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 214 Td (Designed end-to-end data systems spanning ingestion, SQL Server dimensional warehouses,) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 198 Td (Power BI and Python reporting for small and mid-market clients.) Tj ET
+BT /B 9.3 Tf 0.05 0.33 0.31 rg 45 176 Td (EARLIER EXPERIENCE) Tj ET
+0.68 0.74 0.72 RG 0.5 w 45 169 m 567 169 l S
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 153 Td (Hewlett-Packard Enterprise, Analytics & BI Manager \(2015–2016\). American Consolidated) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 137 Td (Media, Data Engineer \(2012–2015\). Snelling, Junior Data Engineer \(2010–2012\).) Tj ET
+BT /B 9.3 Tf 0.05 0.33 0.31 rg 45 115 Td (EDUCATION) Tj ET
+0.68 0.74 0.72 RG 0.5 w 45 108 m 567 108 l S
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 92 Td (MBA, Data Management, University of Kansas \(2010\). B.S., Economics, Texas A&M University) Tj ET
+BT /R 11 Tf 0.075 0.16 0.19 rg 45 76 Td (\(2006\).) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000454 00000 n 
+0000004488 00000 n 
+0000004622 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8959
+%%EOF

@@ -1,0 +1,39 @@
+.c-page{--c-ink:#112f38;--c-teal:#14655e;--c-muted:#455d60;--c-line:#b9c9c4;color:var(--c-ink);max-width:1180px;margin:auto;padding:clamp(3.5rem,8vw,7.25rem) clamp(1.25rem,5vw,4rem) clamp(4rem,8vw,8rem)}
+.c-intro{max-width:57rem;margin:0 0 3rem}
+.c-kicker,.c-date,.c-stack{font-family:ui-monospace,Menlo,monospace}
+.c-kicker{color:var(--c-teal);font-size:.77rem;letter-spacing:.095em;text-transform:uppercase;font-weight:650;margin:0 0 1.35rem}
+.c-intro h1{font-family:'Baskervville',Georgia,serif;font-weight:400;font-size:clamp(3rem,6.6vw,6.2rem);letter-spacing:-.052em;line-height:1.02;max-width:15ch;margin:0 0 1.6rem}
+.c-deck{font-size:clamp(1.09rem,1.8vw,1.32rem);line-height:1.58;color:var(--c-muted);max-width:61ch;margin:0}
+.c-page a{color:var(--c-teal);text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px;font-weight:600}
+.c-page a:hover{color:var(--c-ink)}
+.c-download{margin:-.8rem 0 3.25rem}
+.c-timeline{list-style:none;margin:0;padding:0}
+.c-timeline li,.c-essay section{display:grid;grid-template-columns:minmax(11rem,26%) minmax(0,1fr);gap:2.5rem;border-top:1px solid var(--c-line);padding:2rem 0}
+.c-timeline li>div{max-width:46rem}
+.c-date{font-size:.81rem;color:var(--c-teal);margin:.5rem 0 0}
+.c-timeline h2,.c-essay h2{font-family:'Baskervville',Georgia,serif;font-size:clamp(1.6rem,3vw,2.6rem);letter-spacing:-.032em;line-height:1.13;font-weight:400;margin:0 0 .45rem}
+.c-timeline p:not(.c-date),.c-essay p,.c-domain p{line-height:1.65;margin:.75rem 0;color:var(--c-muted)}
+.c-timeline p.c-role{font-weight:650;color:var(--c-ink);margin:.4rem 0}
+.c-extra{margin-top:.9rem}
+.c-extra summary{color:var(--c-teal);cursor:pointer;font-weight:600;padding:.35rem 0}
+.c-extra dl{margin:.75rem 0 0;padding-left:1rem;border-left:2px solid var(--c-line);line-height:1.6}
+.c-extra dt{font-weight:650}
+.c-extra dd{margin:0 0 .65rem;color:var(--c-muted)}
+.c-domain{border-top:1px solid var(--c-line);padding:0}
+.c-domain:last-child{border-bottom:1px solid var(--c-line)}
+.c-domain summary{display:flex;justify-content:space-between;gap:1.5rem;align-items:center;cursor:pointer;padding:1.75rem 0;list-style:none}
+.c-domain summary::-webkit-details-marker{display:none}
+.c-domain strong{font:400 clamp(1.55rem,3vw,2.55rem)/1.15 'Baskervville',Georgia,serif;letter-spacing:-.03em}
+.c-domain small{display:block;font-size:1rem;color:var(--c-muted);margin:.5rem 0 0;line-height:1.5}
+.c-plus{display:grid;place-items:center;min-width:2.3rem;height:2.3rem;border:1px solid var(--c-line);border-radius:50%;font-size:1.3rem;color:var(--c-teal)}
+.c-plus::before{content:'+'}.c-domain[open] .c-plus::before{content:'−'}
+.c-domain>div{padding:0 1rem 1.25rem;border-left:2px solid var(--c-teal);margin:-.35rem 0 1.2rem;max-width:48rem}
+.c-domain p.c-stack{font-size:.81rem;color:var(--c-teal)}
+.c-end{margin-top:2rem}
+.c-essay section>div{max-width:47rem}.c-essay section>div>:first-child{margin-top:.12rem}
+.c-contact{border-top:1px solid var(--c-line);border-bottom:1px solid var(--c-line);display:grid;grid-template-columns:1.25fr 1fr 1fr}
+.c-contact section{padding:1.8rem 1rem 2rem 0;min-width:0}
+.c-contact h2{font:400 1.5rem 'Baskervville',Georgia,serif;margin:0 0 .75rem}
+.c-contact a{overflow-wrap:anywhere}
+.c-page summary:focus-visible,.c-page a:focus-visible{outline:3px solid #177b72;outline-offset:4px}
+@media(max-width:720px){.c-timeline li,.c-essay section{grid-template-columns:1fr;gap:.7rem;padding:1.5rem 0}.c-contact{grid-template-columns:1fr}.c-contact section+section{border-top:1px solid var(--c-line)}.c-intro{margin-bottom:2rem}.c-download{margin-top:0}.c-deck{font-size:1.07rem}}

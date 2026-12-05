@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="550 105 420 326" role="img" aria-labelledby="title">
+  <title id="title">Zack Gregory · Editorial monogram</title>
+  <defs>
+    <path id="z" d="M593 110H798Q788 119 780 130L620 362H722Q775 359 789 309H794L787 371H555Q572 362 584 344L734 118H665Q610 118 589 182H583Z"/>
+    <path id="g" d="M927 191V245Q895 177 829 175C771 174 742 222 742 292C742 363 774 419 840 420Q865 420 884 406V327Q884 301 856 298V295H963V298Q936 301 936 328V388Q892 426 839 426C756 426 693 373 693 298C693 223 752 169 829 169Q879 169 927 191Z"/>
+    <clipPath id="overlap"><use href="#g"/></clipPath>
+  </defs>
+  <g fill="#07383b"><use href="#g"/><use href="#z"/></g>
+  <use href="#z" clip-path="url(#overlap)" fill="#148253"/>
+</svg>
